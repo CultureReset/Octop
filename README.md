@@ -1,3 +1,14 @@
+> **CultureReset fork of [TencentCloud/Octop](https://github.com/TencentCloud/Octop).** A smarter, self-hosted AI assistant — multi-user, multi-agent.
+>
+> - **Why it is here:** Saved as a reference while building NODE's agents, memory and tools.
+> - **Does anything run from it:** No.
+> - **Changes:** The default branch has no CultureReset commits; it is upstream as of the last sync.
+> - **License:** MIT, from upstream. For updates and issues, use [upstream](https://github.com/TencentCloud/Octop).
+>
+> The upstream README follows unchanged.
+
+---
+
 <p align="center">
   <img src="docs/assets/readme-banner.png" alt="Octop Banner" width="600" />
 </p>
